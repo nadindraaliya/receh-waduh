@@ -1413,7 +1413,7 @@
             }
         }
         </style>
-        <title>Potensi Pengembangan Aset Tanah Wakaf untuk Urban Housing di DKI Jakarta</title>
+        <title>Potensi Pengembangan Aset Tanah Wakaf di DKI Jakarta</title>
     </head>
     <body>
         <div id="map"></div>
@@ -2749,7 +2749,11 @@
         var cmdSearchWrap = document.getElementById('cmdSearchWrap');
 
         function isCompactMobileLayout() {
-            return window.innerWidth <= 820 || (window.innerWidth <= 1024 && window.innerHeight > window.innerWidth);
+            var coarsePointer = false;
+            try {
+                coarsePointer = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+            } catch (e) {}
+            return window.innerWidth <= 820 || (coarsePointer && window.innerWidth <= 1024);
         }
 
         function isLegendVisible() {
@@ -2770,12 +2774,17 @@
         }
 
         function closeAllPanels(exceptName) {
+            var mobileNow = isCompactMobileLayout();
             if (exceptName !== 'papan') {
                 papanDrawer.classList.remove('open');
                 btnTogglePapan.classList.remove('active-rail');
                 setMeasureMode(false);
             }
-            if (exceptName !== 'legend') {
+            if (mobileNow) {
+                if (exceptName !== 'legend') {
+                    setLegendVisible(false);
+                }
+            } else if (exceptName === 'modal') {
                 setLegendVisible(false);
             }
             if (exceptName !== 'modal') {
