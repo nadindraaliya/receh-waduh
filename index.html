@@ -367,7 +367,7 @@
             top: 78px;
             left: 68px;
             z-index: 1001;
-            width: 350px;
+            width: 400px;
             max-width: calc(100vw - 84px);
             max-height: calc(100vh - 125px);
             overflow-y: auto;
@@ -568,12 +568,12 @@
 
         /* Tab 2 Papan Analisis: Direktori & Filter Aset Wakaf */
         .chip-filter-bar {
-            display: flex;
-            gap: 5px;
-            flex-wrap: wrap;
-            margin-bottom: 8px;
-        }
-
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: flex-start;
+			gap: 5px;
+			margin-bottom: 8px;
+		}
         .noir-chip {
             border: 1px solid var(--line-dark);
             background: rgba(255, 255, 255, 0.06);
@@ -958,6 +958,147 @@
         .badge-kurang { background: rgba(212, 175, 55, 0.24); color: #fde047; border: 1px solid rgba(234, 179, 8, 0.4); }
         .badge-tidak { background: rgba(220, 38, 38, 0.24); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.4); }
         .badge-outside { background: rgba(168, 162, 158, 0.2); color: #e7e5e4; border: 1px solid rgba(168, 162, 158, 0.4); }
+        .badge-lanjutan { background: rgba(56, 189, 248, 0.22); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.48); }
+
+        .papan-tabs-4 {
+            grid-template-columns: repeat(4, 1fr) !important;
+        }
+        .papan-tabs-4 .papan-tab {
+            font-size: 9.8px;
+            padding: 6px 4px;
+        }
+
+        /* Union / Kombinasi Layer Box di Legenda & Tab Union */
+        .union-live-box {
+            margin-top: 8px;
+            background: rgba(212, 175, 55, 0.08);
+            border: 1px solid var(--gold-border);
+            border-radius: 11px;
+            padding: 8px 9px;
+            font-size: 10.5px;
+        }
+        .union-live-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            font-weight: 700;
+            color: var(--gold-bright);
+            margin-bottom: 4px;
+        }
+        .union-active-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+            margin-bottom: 6px;
+        }
+        .union-var-pill {
+            background: rgba(212, 175, 55, 0.2);
+            border: 1px solid rgba(212, 175, 55, 0.45);
+            color: var(--gold-bright);
+            border-radius: 999px;
+            padding: 2px 7px;
+            font-size: 9.5px;
+            font-weight: 700;
+        }
+        .union-stat-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5px;
+            margin-bottom: 6px;
+        }
+        .union-stat-card {
+            background: rgba(15, 15, 18, 0.72);
+            border: 1px solid var(--line-dark);
+            border-radius: 8px;
+            padding: 5px 7px;
+            text-align: center;
+        }
+        .union-stat-card strong {
+            display: block;
+            font-size: 13px;
+            line-height: 1.2;
+        }
+        .union-stat-card span {
+            font-size: 9px;
+            color: var(--text-muted);
+        }
+        .union-mini-list {
+            max-height: 120px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            margin-top: 4px;
+        }
+        .union-mini-item {
+            background: rgba(15, 15, 18, 0.65);
+            border: 1px solid var(--line-dark);
+            border-radius: 7px;
+            padding: 4px 7px;
+            cursor: pointer;
+            font-size: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 5px;
+        }
+        .union-mini-item:hover {
+            border-color: var(--gold);
+            background: rgba(212, 175, 55, 0.14);
+        }
+        .union-sub-tabs {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4px;
+            margin-bottom: 8px;
+        }
+        .union-sub-btn {
+            border: 1px solid var(--line-dark);
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-muted);
+            font-family: inherit;
+            font-size: 10px;
+            font-weight: 700;
+            padding: 5px 6px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .union-sub-btn.active-pass {
+            background: rgba(22, 163, 74, 0.24);
+            border-color: rgba(34, 197, 94, 0.55);
+            color: #86efac;
+        }
+        .union-sub-btn.active-fail {
+            background: rgba(220, 38, 38, 0.24);
+            border-color: rgba(239, 68, 68, 0.55);
+            color: #fca5a5;
+        }
+        .union-var-toggle-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            margin-bottom: 9px;
+        }
+        .union-var-chip {
+            border: 1px solid var(--line-dark);
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text-light);
+            border-radius: 999px;
+            padding: 4px 8px;
+            font-size: 10px;
+            font-weight: 600;
+            cursor: pointer;
+            font-family: inherit;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .union-var-chip.active {
+            background: var(--gold-dim);
+            border-color: var(--gold);
+            color: var(--gold-bright);
+        }
 
         .gmaps-link-btn {
             display: inline-flex;
@@ -1412,6 +1553,82 @@
                 text-overflow: ellipsis;
             }
         }
+		@media (min-width: 821px) {
+			.papan-analisis-drawer {
+			width: 395px;
+			}
+		}
+
+		.chip-filter-bar {
+			justify-content: center;
+		}
+
+		/* Baris 1: Semua + Analisis Lanjutan */
+		#wakafFilterGroup .noir-chip[data-kelas="ALL"] {
+			flex: 0 0 auto;
+			text-align: middle;
+		}
+		#wakafFilterGroup .noir-chip[data-kelas="ANALISIS_LANJUTAN"] {
+			flex: 1 1 auto;
+			text-align: middle;
+		}
+
+		/* Baris 2: Sesuai, Kurang Sesuai, Tidak Sesuai sejajar 3 kolom */
+		#wakafFilterGroup .noir-chip[data-kelas="Sesuai"],
+		#wakafFilterGroup .noir-chip[data-kelas="Kurang Sesuai"],
+		#wakafFilterGroup .noir-chip[data-kelas="Tidak Sesuai"] {
+			flex: 1 1 calc(33.333% - 4px);
+			text-align: middle;
+		}
+
+		.papan-analisis-drawer,
+		.legend-drawer-panel,
+		.wakaf-directory-list,
+		.union-mini-list,
+		.cmd-search-results,
+		.modal-card {
+			scrollbar-width: thin;
+			scrollbar-color: rgba(212, 175, 55, 0.45) rgba(15, 15, 18, 0.9);
+		}
+
+		.papan-analisis-drawer::-webkit-scrollbar,
+		.legend-drawer-panel::-webkit-scrollbar,
+		.wakaf-directory-list::-webkit-scrollbar,
+		.union-mini-list::-webkit-scrollbar,
+		.cmd-search-results::-webkit-scrollbar,
+		.modal-card::-webkit-scrollbar {
+			width: 6px;
+			height: 6px;
+		}
+
+		.papan-analisis-drawer::-webkit-scrollbar-track,
+		.legend-drawer-panel::-webkit-scrollbar-track,
+		.wakaf-directory-list::-webkit-scrollbar-track,
+		.union-mini-list::-webkit-scrollbar-track,
+		.cmd-search-results::-webkit-scrollbar-track,
+		.modal-card::-webkit-scrollbar-track {
+			background: rgba(15, 15, 18, 0.9);
+			border-radius: 999px;
+		}
+
+		.papan-analisis-drawer::-webkit-scrollbar-thumb,
+		.legend-drawer-panel::-webkit-scrollbar-thumb,
+		.wakaf-directory-list::-webkit-scrollbar-thumb,
+		.union-mini-list::-webkit-scrollbar-thumb,
+		.cmd-search-results::-webkit-scrollbar-thumb,
+		.modal-card::-webkit-scrollbar-thumb {
+			background: rgba(212, 175, 55, 0.42);
+			border-radius: 999px;
+		}
+
+		.papan-analisis-drawer::-webkit-scrollbar-thumb:hover,
+		.legend-drawer-panel::-webkit-scrollbar-thumb:hover,
+		.wakaf-directory-list::-webkit-scrollbar-thumb:hover,
+		.union-mini-list::-webkit-scrollbar-thumb:hover,
+		.cmd-search-results::-webkit-scrollbar-thumb:hover,
+		.modal-card::-webkit-scrollbar-thumb:hover {
+			background: #d4af37;
+		}
         </style>
         <title>Potensi Pengembangan Aset Tanah Wakaf di DKI Jakarta</title>
     </head>
@@ -1506,10 +1723,11 @@
                 <button type="button" class="icon-btn-noir" id="btnClosePapanAnalisis" title="Tutup Papan Analisis">&times;</button>
             </div>
 
-            <div class="papan-tabs" role="tablist">
+            <div class="papan-tabs papan-tabs-4" role="tablist">
                 <button type="button" class="papan-tab active" data-ptab="ringkasan">Ringkasan</button>
                 <button type="button" class="papan-tab" data-ptab="direktori">Daftar Aset</button>
-                <button type="button" class="papan-tab" data-ptab="alat">Kontrol &amp; Ukur</button>
+                <button type="button" class="papan-tab" data-ptab="union">Union Layer</button>
+                <button type="button" class="papan-tab" data-ptab="alat">Ukur &amp; Opasitas</button>
             </div>
 
             <!-- SUB-TAB 1: RINGKASAN SPASIAL & KOMPOSISI -->
@@ -1525,20 +1743,44 @@
                     <div class="donut-legend-list" id="donutLegendList"></div>
                 </div>
 
+                <!-- Highlight Skor Sempurna = 2 (Analisis Lanjutan) -->
+                <div class="union-live-box" style="margin-top:0; margin-bottom:10px; cursor:pointer;" id="cardShortcutAnalisisLanjutan" title="Klik untuk memfilter 17 titik Analisis Lanjutan (Skor Total = 2)">
+                    <div class="union-live-header" style="margin-bottom:2px;">
+                        <span><i class="fas fa-star"></i> Prioritas Analisis Lanjutan</span>
+                        <span class="badge-kelas badge-lanjutan" id="countSkor2Badge">17 Titik (Top Ranking)</span>
+                    </div>
+                    <div style="font-size:10px; color:var(--text-muted); line-height:1.45;">
+                        Subset dari kategori <strong style="color:#86efac;">Sesuai</strong> yang menjadi <strong>17 prioritas top ranking</strong> di seluruh variabel. Klik untuk menyorot di peta.
+                    </div>
+                </div>
+
                 <div class="section-kicker">Sebaran Aset per Wilayah Administrasi</div>
                 <div class="city-breakdown-box" id="cityBreakdownBox"></div>
             </div>
 
             <!-- SUB-TAB 2: DIREKTORI INTERAKTIF ASET TANAH WAKAF -->
             <div class="papan-pane" id="ptab-direktori">
-                <div class="section-kicker" style="margin-top:0;">Filter Kelas Kesesuaian</div>
+                <div class="section-kicker" style="margin-top:0;">Filter Kelas &amp; Prioritas Tapak</div>
                 <div class="chip-filter-bar" id="wakafFilterGroup">
                     <button type="button" class="noir-chip active" data-kelas="ALL">Semua</button>
+                    <button type="button" class="noir-chip" data-kelas="ANALISIS_LANJUTAN"><i class="fas fa-star" style="font-size:9px;"></i> Analisis Lanjutan (Top Ranking)</button>
                     <button type="button" class="noir-chip" data-kelas="Sesuai">Sesuai</button>
                     <button type="button" class="noir-chip" data-kelas="Kurang Sesuai">Kurang Sesuai</button>
                     <button type="button" class="noir-chip" data-kelas="Tidak Sesuai">Tidak Sesuai</button>
                 </div>
+                <div id="direktoriCountCaption" style="font-size:10px; color:var(--text-muted); margin-bottom:6px;">Menampilkan 62 titik aset tanah wakaf</div>
                 <div class="wakaf-directory-list" id="wakafDirectoryList"></div>
+            </div>
+
+            <!-- SUB-TAB 3: UNION / KOMBINASI LAYER VARIABEL ALA QGIS -->
+            <div class="papan-pane" id="ptab-union">
+                <div class="section-kicker" style="margin-top:0;">Kombinasi Layer Variabel (Irisan Skor 2)</div>
+                <p style="font-size:10.5px; color:var(--text-muted); margin:0 0 8px 0; line-height:1.45;">
+                    Centang variabel penentu di bawah atau di <strong>Legenda Peta</strong> untuk melihat titik mana yang lolos kriteria gabungan (Skor 2 di semua variabel terpilih) dan mana yang gugur.
+                </p>
+                <div class="union-var-toggle-grid" id="unionVarChipGroup"></div>
+
+                <div id="unionPapanResultContainer"></div>
             </div>
 
             <!-- SUB-TAB 3: KONTROL TRANSPARANSI & MEASURE TOOL -->
@@ -1583,6 +1825,7 @@
 
                 <div class="legend-section-title">Variabel Penentu Analisis</div>
                 <div id="legendExtraList"></div>
+                <div id="legendUnionSummaryBox" class="union-live-box" style="display:none;"></div>
 
                 <div class="legend-section-title">Basemap</div>
                 <div class="legend-item-row">
@@ -1878,9 +2121,20 @@
             var low = txt.toLowerCase();
             var cls = 'badge-kurang';
             if (low.indexOf('diluar') !== -1) cls = 'badge-outside';
+            else if (low.indexOf('lanjutan') !== -1) cls = 'badge-lanjutan';
             else if (low === 'sesuai') cls = 'badge-sesuai';
             else if (low.indexOf('tidak') !== -1) cls = 'badge-tidak';
             return '<span class="badge-kelas ' + cls + '">' + txt + '</span>';
+        }
+
+		function isSkorSempurna(val, props) {
+			return !!(props && props['Is_Top_Rank'] === true);
+			}
+
+        function isVarSkor2(val) {
+            if (val === null || val === undefined) return false;
+            var num = parseFloat(String(val).replace(',', '.'));
+            return !isNaN(num) && Math.abs(num - 2) < 0.001;
         }
 
         /* Point-in-Polygon Helper (Ray Casting untuk GeoJSON Polygon / MultiPolygon) */
@@ -2416,47 +2670,207 @@
         bounds_group.addLayer(layer_AdministrasiKabupatenKota_8);
         map.addLayer(layer_AdministrasiKabupatenKota_8);
 
+        var EXCEL_SKORING_DATA = [{"no": 1, "nama": "Yayasan Az-Ziraniyah", "alamat": "Jl. Bakti Pedongkelan Belakang RT. 010/013", "luas": "709", "geo": 1, "topo": 1, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 2, "nama": "Pimpinan Wilayah Persatuan Islam (PERSIS)", "alamat": "Jl. P RT 003/02", "luas": "334", "geo": 2, "topo": 1, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 3, "nama": "Majelis Ta'lim Insan Bertaqwa", "alamat": "Jl. Cempaka Putih Barat XI Rt. 004/011", "luas": "111", "geo": 2, "topo": 2, "rdtr": 1, "banjir": 2, "gempa": 2, "isTopRank": false}, {"no": 4, "nama": "Yayasan Al Istiqomah", "alamat": "Jl. Cempaka Putih Timur Rt. 011/03", "luas": "950", "geo": 2, "topo": 2, "rdtr": 1, "banjir": 2, "gempa": 2, "isTopRank": false}, {"no": 5, "nama": "Yayasan Sitti Chadidjah Abdulrahman Hasan", "alamat": "Jl. Rawasari Selatan No.36 Rt. 017/09", "luas": "324", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": true}, {"no": 6, "nama": "Yayasan Pesona Al-Muttaqin", "alamat": "Jl. Percetakan Negara C 228 Rt. 003/05", "luas": "110", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": true}, {"no": 7, "nama": "PW PERSIS DKI Jakarta", "alamat": "Jl Petojo Binatu II RT 003/07", "luas": "99", "geo": 2, "topo": 1, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": false}, {"no": 8, "nama": "Kantor PW PERSIS DKI Jakarta", "alamat": "Jl Mardani Gang S no 4 RT 002/05", "luas": "145", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": true}, {"no": 9, "nama": "Yayasan Miftahussa'adah Al-Khairiah", "alamat": "Jl Mardani Raya no. 37 RT 006/09", "luas": "", "geo": 2, "topo": 2, "rdtr": 1, "banjir": 2, "gempa": 1, "isTopRank": false}, {"no": 10, "nama": "PW PERSIS DKI Jakarta", "alamat": "Jl Kampung Rawa Sawah II RT 008/06", "luas": "84", "geo": 2, "topo": 2, "rdtr": 1, "banjir": 2, "gempa": 2, "isTopRank": false}, {"no": 11, "nama": "Yayasan Baitul Ilmi Al Falah", "alamat": "Jl. Serdang Baru VII A No. 7 Rt.003/05", "luas": "225", "geo": 2, "topo": 1, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 12, "nama": "Yayasan Lathoiful Istiqlal", "alamat": "Jl. Gang .H. Abdullah 5 Rt. 003/10", "luas": "249", "geo": 2, "topo": 1, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 13, "nama": "Yayasan Pendidikan Jamiat Kheir", "alamat": "Jl. K. H. Mas Mansyur No. 17", "luas": "2.890", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 14, "nama": "Yayasan Nuurus Sa'aadah", "alamat": "Jl.Gg. Timah No.14 Rt. 004/07", "luas": "105", "geo": 2, "topo": 1, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 15, "nama": "Majlis Ta'lim Al Huda", "alamat": "Jl. Cilandak Dalam Tengah II Rt/Rw. 001/01", "luas": "6805", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 1, "isTopRank": false}, {"no": 16, "nama": "Yayasan Permata Sari", "alamat": "Jl. Mampang Prapatan VI no. 11 RT 001/02", "luas": "396", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": true}, {"no": 17, "nama": "Ikatan Cendikiawan Muslim Se-Indonesia (ICMI)", "alamat": "Jl. Warung Jati Timur No. 1 Rt005/003", "luas": "344", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": true}, {"no": 18, "nama": "Yayasan Darul Hasanah Amnah", "alamat": "jln. Warung Jati Timur gang AL Barkah No.61 RT 004/03", "luas": "331", "geo": 2, "topo": 2, "rdtr": 1, "banjir": 2, "gempa": 2, "isTopRank": false}, {"no": 19, "nama": "Yayasan Darut Taubah", "alamat": "JL. Rawajati Timur II No. 70 RT. 03/08", "luas": "1715", "geo": 2, "topo": 2, "rdtr": 1, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 20, "nama": "YAYASAN IKHWANUL JANNAH", "alamat": "Gg Raya RT. 007/001", "luas": "150", "geo": 2, "topo": 2, "rdtr": 1, "banjir": 2, "gempa": 2, "isTopRank": false}, {"no": 21, "nama": "Yayasan An-Najah", "alamat": "Jl. Ciledung Raya No.10 Rt 001/04", "luas": "300", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 1, "isTopRank": false}, {"no": 22, "nama": "Yayasan Kyai Haji Abdul Mughny Kuningan", "alamat": "Jl. Mega Kuningan Barat RT 004/05", "luas": "1189", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": true}, {"no": 23, "nama": "YAYASAN ISLAM AL-QALAM AMANAH UMMAT", "alamat": "Proyek Pasar Rumput", "luas": "260", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": true}, {"no": 24, "nama": "Yayasan Aala Hamid Wa Basyir", "alamat": "Jl. Raya Bekasi Km.23,5 No.1 Buaran Cakung Rt 002/02", "luas": "1.146", "geo": 1, "topo": 1, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 25, "nama": "Yayasan Jami As Sholawat Buaran", "alamat": "Jl P. Komaruddin Buaran RT 008/002", "luas": "292", "geo": 1, "topo": 2, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 26, "nama": "Yayasan Pendidikan Islam Al-Karomiyah (YPAK)", "alamat": "Jl. Raya Bekasi KM 18, Rt. 008/04", "luas": "1.269", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": true}, {"no": 27, "nama": "Yayasan Masjid Jami Ar Ridho", "alamat": "Jl Dr Krt Radjiman Widyodiningrat RT 001/010", "luas": "376", "geo": 2, "topo": 1, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 28, "nama": "Yayasan Amal dan Kesejahteraan Umat Barakatullah", "alamat": "Jl Mutiara Raya Blok J4 no 29", "luas": "420", "geo": 2, "topo": 1, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 29, "nama": "Yayasan Ar-Ridho Cakung", "alamat": "Jl Anggrek Utara 4, Pulogebang Permai Selatan", "luas": "1.980", "geo": 2, "topo": 2, "rdtr": 1, "banjir": 2, "gempa": 2, "isTopRank": false}, {"no": 30, "nama": "Yayasan Al-Wathoniyah 19", "alamat": "Jl. Rawa Bebek Rt 012/001", "luas": "655", "geo": 2, "topo": 2, "rdtr": 1, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 31, "nama": "Yayasan Al-Muhyi Al-Istiqomah", "alamat": "Jl. Krama Yudha No.1, Rt 009/05, Petukangan", "luas": "340", "geo": 2, "topo": 1, "rdtr": 1, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 32, "nama": "TKQ dan TPQ Nurul Islam", "alamat": "Jl. Madrasah No. 45A Rt 008/01", "luas": "118", "geo": 2, "topo": 2, "rdtr": 1, "banjir": 2, "gempa": 2, "isTopRank": false}, {"no": 33, "nama": "Yayasan Lentera Sunnah Madani", "alamat": "Jl Raya Cilangkap ni 1.000 RT 004/02", "luas": "511", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": true}, {"no": 34, "nama": "Yayasan Fadhilatur Ridha Mubaaroka", "alamat": "Jl As-syafi'iyah no. 99 RT 004/03", "luas": "107", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": true}, {"no": 35, "nama": "Yayasan Panti Sosial Yatim piatu Payung Agung", "alamat": "Jl. SMP 160, RT.5/RW.5", "luas": "207", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": true}, {"no": 36, "nama": "Yayasan Karakter Muslim", "alamat": "Jl. Tengki No.31 C Rt 008/03", "luas": "270", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 1, "isTopRank": false}, {"no": 37, "nama": "Yayasan Nurul Hikmah Cipayung", "alamat": "Masjid Jami' Nurul Hikmah Cipayung, RT.4/RW.6", "luas": "201", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 1, "isTopRank": false}, {"no": 38, "nama": "Yayasan Muasasah Riyadhul Amal", "alamat": "Jl Kramat III no. 43 RT 006/010", "luas": "323", "geo": 2, "topo": 2, "rdtr": 1, "banjir": 2, "gempa": 2, "isTopRank": false}, {"no": 39, "nama": "Yayasan Daarul Muttaqien Munjul", "alamat": "Jl Makmur RT 03/04", "luas": "1.050", "geo": 2, "topo": 2, "rdtr": 1, "banjir": 2, "gempa": 2, "isTopRank": false}, {"no": 40, "nama": "Persyarikatan Muhammadiyah Jakarta Yogyakarta", "alamat": "Jl.Bunut Rt. 004/04", "luas": "2.535", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": true}, {"no": 41, "nama": "Yayasan Pondok Nasyit Al-Amin", "alamat": "Jl. Amanah 1 RT.003/02", "luas": "100", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 1, "isTopRank": false}, {"no": 42, "nama": "Yayasan Mualaf Center Aya Sofya (Masjid Jami Miftahul Jannah)", "alamat": "Jl Bantar Jati RT 007/02", "luas": "514", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 43, "nama": "Yayasan Al hidayah Pembina Umat", "alamat": "Jl. Pagelarang RT 002/001", "luas": "150", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 44, "nama": "Yayasan Al Ma'ruf", "alamat": "Jl Raya Lapangan Tembak RT 003/010", "luas": "1252", "geo": 2, "topo": 2, "rdtr": 1, "banjir": 2, "gempa": 2, "isTopRank": false}, {"no": 45, "nama": "Yayasan Majelis Pend.Islam Syifaul Qulub Plus", "alamat": "Jl. Usman Naim Rt 011/011 No. 24A", "luas": "270", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": true}, {"no": 46, "nama": "Yayasan Al-Fajar Kampung Baru", "alamat": "Jl Kampung Baru I No. 22 RT 010/009", "luas": "201", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": true}, {"no": 47, "nama": "Yayasan Pendidikan Islam Ibrahimiyah", "alamat": "Jl. Bungur 3 RT 010/006", "luas": "1833", "geo": 2, "topo": 2, "rdtr": 1, "banjir": 1, "gempa": 1, "isTopRank": false}, {"no": 48, "nama": "Yayasan Al Kahfi Indonesia Satu", "alamat": "Jl.Muhayang Rt. 011/001", "luas": "1155", "geo": 2, "topo": 2, "rdtr": 1, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 49, "nama": "Yayasan Harun Sofia Al Fakhri", "alamat": "Jl Pahlawan Revolusi no. 9 RT 009/04", "luas": "696", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": true}, {"no": 50, "nama": "Yayasan Wakaf Nurul Iman Pondok Bambu", "alamat": "Jl Kesehatan no 7 Pondok Bambu Permai RT 002/05", "luas": "154", "geo": 2, "topo": 2, "rdtr": 1, "banjir": 2, "gempa": 1, "isTopRank": false}, {"no": 51, "nama": "Yayasan Darul Ma'arif Daaima", "alamat": "Jl Kav DKI Blok K3 ni 1 RT 002/09", "luas": "140", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 1, "gempa": 1, "isTopRank": false}, {"no": 52, "nama": "Yayasan Ittihadul Anwar", "alamat": "Jl Kayu Manis Amd RT 03/05", "luas": "3710", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 53, "nama": "Yayasan Da'wah Syi'arul Islam (Yadai)", "alamat": "Jl. Kayu Manis Barat No. 99", "luas": "1.008", "geo": 2, "topo": 2, "rdtr": 1, "banjir": 2, "gempa": 2, "isTopRank": false}, {"no": 54, "nama": "Yayasan Islamic Centre Wadi Mubarak", "alamat": "Jl Utan kayu Raya no 81 RT 001/08", "luas": "346", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 55, "nama": "Masjid Tjia Kang Hoo (Yayasan Haji Abdul Soleh)", "alamat": "Jl Tipar RT 002/007", "luas": "740", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 56, "nama": "YAYASAN AL-MUTTAQIEN", "alamat": "JL. RAYA CILINCING (EX KOMP. GAYA MOTOR)", "luas": "1150", "geo": 1, "topo": 1, "rdtr": 1, "banjir": 2, "gempa": 2, "isTopRank": false}, {"no": 57, "nama": "YAYASAN ADDINIYAH ATTAHIRIYAH", "alamat": "RT.002/004", "luas": "802", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": true}, {"no": 58, "nama": "Sekolah Dasar Islam Terpadu (SDIT) Baiturrahman", "alamat": "Jl. Tipar Capung Gang Gempol RT. 002/04", "luas": "802", "geo": 2, "topo": 1, "rdtr": 1, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 59, "nama": "Pimpinan Wilayah PERSIS DKI Jakarta", "alamat": "Jl Pademangan IV Gang 07 No. 08 RT 05/08", "luas": "115", "geo": 2, "topo": 1, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 60, "nama": "YPI MIFTAHUL ULUM", "alamat": "PENJARINGAN", "luas": "360", "geo": 2, "topo": 1, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 61, "nama": "YAYASAN DARUL GHUFRON", "alamat": "PENJARINGAN", "luas": "102", "geo": 2, "topo": 1, "rdtr": 2, "banjir": 1, "gempa": 2, "isTopRank": false}, {"no": 62, "nama": "PW PERSIS Bambu Apus", "alamat": "Masjid Jami' Al-'Ittihaad, Raya No.101,, Jl. Mpok Nori, RT. 1/RW.1, Bambu Apus, Kec. Cipayung, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13890", "luas": "4220", "geo": 2, "topo": 2, "rdtr": 2, "banjir": 2, "gempa": 2, "isTopRank": true}];
+
+        function normalizeWakafKey(s) {
+            return String(s || '')
+                .toLowerCase()
+                .replace(/[^a-z0-9\s]/g, ' ')
+                .replace(/\s+/g, ' ')
+                .trim();
+        }
+
+        function matchExcelRecord(feature, idx) {
+            var p = (feature && feature.properties) || {};
+            var rawName = String(p['Name'] || p['Nama'] || p['NAMA'] || p['Nama_Objek'] || '');
+            var targetKey = normalizeWakafKey(rawName);
+            var noVal = p['NO'] || p['No'] || p['no'] || p['fid'] || p['FID'] || p['id'] || p['ID'];
+
+            if (targetKey) {
+                var exactMatches = EXCEL_SKORING_DATA.filter(function(r) {
+                    return normalizeWakafKey(r.nama) === targetKey;
+                });
+                if (exactMatches.length === 1) return exactMatches[0];
+                if (exactMatches.length > 1 && noVal !== undefined && noVal !== null) {
+                    var byNo = exactMatches.find(function(r) { return String(r.no) === String(noVal); });
+                    if (byNo) return byNo;
+                }
+                if (exactMatches.length >= 1) return exactMatches[0];
+
+                // Pencocokan token ketat: wajib punya minimal 2 token spesifik non-umum yang sama
+                var genericTokens = ['yayasan', 'masjid', 'jami', 'majelis', 'talim', 'taklim', 'pimpinan', 'wilayah', 'dki', 'jakarta', 'pondok', 'pesantren', 'tkq', 'tpq', 'sdit', 'ypi'];
+                var tTokens = targetKey.split(' ').filter(function(t) { return t.length > 2 && genericTokens.indexOf(t) === -1; });
+                var bestRec = null;
+                var bestScore = 0;
+
+                if (tTokens.length > 0) {
+                    EXCEL_SKORING_DATA.forEach(function(r) {
+                        var rKey = normalizeWakafKey(r.nama);
+                        var rTokens = rKey.split(' ').filter(function(t) { return t.length > 2 && genericTokens.indexOf(t) === -1; });
+                        var overlap = 0;
+                        tTokens.forEach(function(tk) {
+                            if (rTokens.indexOf(tk) !== -1) overlap++;
+                        });
+                        var minLen = Math.min(tTokens.length, rTokens.length);
+                        if (overlap >= 2 || (minLen === 1 && overlap === 1 && tTokens.length === 1 && rTokens.length === 1)) {
+                            if (overlap > bestScore) {
+                                bestScore = overlap;
+                                bestRec = r;
+                            }
+                        }
+                    });
+                }
+                if (bestRec) return bestRec;
+            }
+
+            // Jika nama tidak cocok di rekap skoring, jangan pakai nomor/urutan acak agar atribut tidak tertukar
+            return null;
+        }
+
+        // Sinkronisasi atribut pendukung (alamat, luas, 5 variabel, & status 17 titik top ranking)
+        // TANPA mengubah kelas Kesesuaian dari poligon kesesuaian lahan
+        if (typeof json_LokasiTanahWakaf_9 !== 'undefined' && Array.isArray(json_LokasiTanahWakaf_9.features)) {
+            json_LokasiTanahWakaf_9.features.forEach(function(feat, idx) {
+                var p = feat.properties || (feat.properties = {});
+                var rec = matchExcelRecord(feat, idx);
+                if (rec) {
+                    p['Alamat_Excel'] = rec.alamat;
+                    p['Luas_m2'] = rec.luas;
+                    p['Skor_Geol'] = rec.geo;
+                    p['Skor_Topo'] = rec.topo;
+                    p['Skor_RDTR'] = rec.rdtr;
+                    p['Skor_Banjr'] = rec.banjir;
+                    p['Skor_Gempa'] = rec.gempa;
+                    p['Is_Top_Rank'] = !!rec.isTopRank;
+                    if (rec.isTopRank) {
+                        p['Kesesuaian'] = 'Sesuai';
+                    }
+                } else {
+                    p['Alamat_Excel'] = null;
+                    p['Luas_m2'] = null;
+                    p['Is_Top_Rank'] = false;
+                }
+            });
+        }
+
         /* Layer 9: Lokasi Tanah Wakaf */
         var wakafLayerLookup = [];
+        var activeUnionVarIds = []; // Variabel penentu yang sedang aktif/dicentang untuk simulasi Union QGIS
+
+        function getFeatureRdtrSkor(feature, latlng) {
+            var p = (feature && feature.properties) || {};
+            if (p['Skor_RDTR'] !== undefined && p['Skor_RDTR'] !== null && String(p['Skor_RDTR']).trim() !== '') {
+                return p['Skor_RDTR'];
+            }
+            // Fallback spasial dari layer RDTR jika properti Skor_RDTR tidak tertanam langsung di titik wakaf
+            if (latlng && typeof json_RencanaDetailTataRuangRDTR_5 !== 'undefined' && json_RencanaDetailTataRuangRDTR_5.features) {
+                for (var i = 0; i < json_RencanaDetailTataRuangRDTR_5.features.length; i++) {
+                    var f = json_RencanaDetailTataRuangRDTR_5.features[i];
+                    if (pointInGeometry(latlng, f.geometry)) {
+                        return (f.properties && f.properties['Skor_RDTR']) || null;
+                    }
+                }
+            }
+            // Jika Skor_Total = 2, semua variabel pasti bernilai 2
+            if (isSkorSempurna(p['Skor_Total'], p)) return 2;
+            return null;
+        }
+
+        function evaluateWakafUnionStatus(wItem) {
+            if (!activeUnionVarIds || activeUnionVarIds.length === 0) {
+                return { active: false, passed: true, failedVars: [] };
+            }
+            var failedVars = [];
+            var activeSet = {};
+            activeUnionVarIds.forEach(function(id) { activeSet[id] = true; });
+            UNION_VAR_ORDER.forEach(function(vId) {
+                if (!activeSet[vId]) return;
+                var skorVal = wItem.scores[vId];
+                if (!isVarSkor2(skorVal)) {
+                    failedVars.push(UNION_VAR_META[vId].shortLabel);
+                }
+            });
+            if (failedVars.length === 0 && activeUnionVarIds.length === UNION_VAR_ORDER.length && !wItem.isSempurna) {
+                failedVars.push('Bukan Top Ranking');
+            }
+            return {
+                active: true,
+                passed: failedVars.length === 0,
+                failedVars: failedVars
+            };
+        }
+
         function pop_LokasiTanahWakaf_9(feature, layer) {
             var p = feature.properties || {};
             var namaWakaf = p['Name'] || 'Lokasi Tanah Wakaf';
-            var kelas = p['Kesesuaian'] || '-';
+            var sempurna = isSkorSempurna(p['Skor_Total'], p);
             var latlng = layer.getLatLng ? layer.getLatLng() : null;
             var wilayahInfo = latlng ? detectWilayahAndZona(latlng) : { wilayah: 'DKI Jakarta' };
+            var polyZona = (wilayahInfo && wilayahInfo.insideDKI && wilayahInfo.zona && wilayahInfo.zona !== 'Tidak terklasifikasi')
+                ? wilayahInfo.zona
+                : null;
+            var kelas = sempurna ? 'Sesuai' : (polyZona || p['Kesesuaian'] || '-');
+            p['Kesesuaian'] = kelas;
+            var skorRdtrVal = getFeatureRdtrSkor(feature, latlng);
 
             var mapsBtn = latlng
                 ? '<div style="margin-top:8px;"><a class="gmaps-link-btn" href="' + gmapsUrl(latlng.lat, latlng.lng) + '" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Buka Google Maps</a></div>'
                 : '';
 
-            layer.bindTooltip('<b>' + fmtVal(namaWakaf) + '</b><br>Status: ' + kelas, { direction: 'top', className: 'kec-tooltip' });
+            var statusLabel = sempurna ? (kelas + ' • Analisis Lanjutan (Top Ranking)') : kelas;
+            layer.bindTooltip('<b>' + fmtVal(namaWakaf) + '</b><br>Status: ' + statusLabel, { direction: 'top', className: 'kec-tooltip' });
 
+            var statusBadges = badgeKesesuaian(kelas) + (sempurna ? ' ' + badgeKesesuaian('Analisis Lanjutan') : '');
             var popupContent = buildCleanPopup(fmtVal(namaWakaf), [
                 ['Wilayah', fmtVal(wilayahInfo.wilayah)],
-                ['Kesesuaian Lahan', badgeKesesuaian(kelas)],
-                ['Skor Total', fmtVal(p['Skor_Total'])],
-                ['Kondisi Geologi (10%)', labelSkor2Kelas(p['Skor_Geol'])],
-                ['Topografi (10%)', labelSkor2Kelas(p['Skor_Topo'])],
+                ['Alamat', fmtVal(p['Alamat_Excel'])],
+                ['Luas Lahan', fmtVal(p['Luas_m2'], ' m²')],
+                ['Kesesuaian Lahan', statusBadges],
+                ['RDTR (40%)', labelSkor2Kelas(skorRdtrVal)],
                 ['Risiko Banjir (20%)', labelSkor2Kelas(p['Skor_Banjr'])],
-                ['Risiko Gempa Bumi (20%)', labelSkor2Kelas(p['Skor_Gempa'])]
+                ['Risiko Gempa Bumi (20%)', labelSkor2Kelas(p['Skor_Gempa'])],
+                ['Kondisi Geologi (10%)', labelSkor2Kelas(p['Skor_Geol'])],
+                ['Topografi (10%)', labelSkor2Kelas(p['Skor_Topo'])]
             ], mapsBtn);
             layer.bindPopup(popupContent, { maxHeight: 400 });
 
             if (latlng) {
-                wakafLayerLookup.push({
+                var wObj = {
                     name: String(namaWakaf),
                     kelas: String(kelas),
                     skorTotal: p['Skor_Total'] || '-',
+                    luas: p['Luas_m2'] || '-',
+                    isSempurna: sempurna,
+                    scores: {
+                        rdtr: skorRdtrVal,
+                        banjir: p['Skor_Banjr'],
+                        gempa: p['Skor_Gempa'],
+                        geol: p['Skor_Geol'],
+                        topo: p['Skor_Topo']
+                    },
                     wilayah: wilayahInfo.wilayah,
                     latlng: latlng,
                     layer: layer
-                });
+                };
+                feature._wakafObj = wObj;
+                wakafLayerLookup.push(wObj);
             }
         }
 
         function style_LokasiTanahWakaf_9_0(feature) {
-            var kelas = String((feature && feature.properties && feature.properties['Kesesuaian']) || '');
-            var isVisible = (activeWakafFilter === 'ALL' || activeWakafFilter.toLowerCase() === kelas.toLowerCase());
+            var p = (feature && feature.properties) || {};
+            var kelas = String(p['Kesesuaian'] || '');
+            var sempurna = isSkorSempurna(p['Skor_Total'], p);
+            var isVisible = false;
+
+            if (activeWakafFilter === 'ALL') {
+                isVisible = true;
+            } else if (activeWakafFilter === 'ANALISIS_LANJUTAN') {
+                isVisible = sempurna;
+            } else {
+                isVisible = (activeWakafFilter.toLowerCase() === kelas.toLowerCase());
+            }
+
             if (!isVisible) {
                 return {
                     pane: 'pane_LokasiTanahWakaf_9',
@@ -2466,6 +2880,55 @@
                     interactive: false
                 };
             }
+
+            // Jika mode Union layer variabel sedang aktif, bedakan visual titik yang Lolos vs Gugur
+            var wObj = feature && feature._wakafObj;
+            if (activeUnionVarIds.length > 0 && wObj) {
+                var uEval = evaluateWakafUnionStatus(wObj);
+                if (uEval.passed) {
+                    return {
+                        pane: 'pane_LokasiTanahWakaf_9',
+                        radius: 7.5,
+                        opacity: 1,
+                        color: '#111113',
+                        weight: 1.8,
+                        fill: true,
+                        fillOpacity: 1,
+                        fillColor: '#4ade80',
+                        interactive: true
+                    };
+                } else {
+                    return {
+                        pane: 'pane_LokasiTanahWakaf_9',
+                        radius: 5.2,
+                        opacity: 0.75,
+                        color: '#111113',
+                        weight: 1.2,
+                        fill: true,
+                        fillOpacity: 0.45,
+                        fillColor: '#f87171',
+                        interactive: true
+                    };
+                }
+            }
+
+            if (activeWakafFilter === 'ANALISIS_LANJUTAN' || sempurna) {
+                return {
+                    pane: 'pane_LokasiTanahWakaf_9',
+                    radius: activeWakafFilter === 'ANALISIS_LANJUTAN' ? 7.5 : 6.5,
+                    opacity: 1,
+                    color: '#111113',
+                    dashArray: '',
+                    lineCap: 'butt',
+                    lineJoin: 'miter',
+                    weight: 1.6,
+                    fill: true,
+                    fillOpacity: 1,
+                    fillColor: activeWakafFilter === 'ANALISIS_LANJUTAN' ? '#38bdf8' : '#f3d06b',
+                    interactive: true,
+                };
+            }
+
             return {
                 pane: 'pane_LokasiTanahWakaf_9',
                 radius: 6.5,
@@ -2560,6 +3023,28 @@
             });
         }
 
+        var UNION_VAR_META = {
+            rdtr:   { id: 'rdtr',   shortLabel: 'RDTR',        fullLabel: 'RDTR (40%)',          layer: layer_RencanaDetailTataRuangRDTR_5 },
+            banjir: { id: 'banjir', shortLabel: 'Banjir',      fullLabel: 'Risiko Banjir (20%)', layer: layer_ResikoBencanaBanjir_4 },
+            gempa:  { id: 'gempa',  shortLabel: 'Gempa Bumi',  fullLabel: 'Risiko Gempa (20%)',  layer: layer_ResikoBencanaGempaBumi_6 },
+            topo:   { id: 'topo',   shortLabel: 'Topografi',   fullLabel: 'Topografi (10%)',     layer: layer_Topografi_3 },
+            geol:   { id: 'geol',   shortLabel: 'Geologi',     fullLabel: 'Geologi (10%)',       layer: layer_Geologi_2 }
+        };
+        var UNION_VAR_ORDER = ['rdtr', 'banjir', 'gempa', 'topo', 'geol'];
+        var unionPapanListTab = 'pass'; // 'pass' or 'fail'
+        var unionLegendListTab = 'pass';
+
+        function syncActiveUnionVarsFromMap() {
+            activeUnionVarIds = UNION_VAR_ORDER.filter(function(vId) {
+                var meta = UNION_VAR_META[vId];
+                return meta && meta.layer && map.hasLayer(meta.layer);
+            });
+            updateUnionUI();
+            if (typeof layer_LokasiTanahWakaf_9 !== 'undefined') {
+                layer_LokasiTanahWakaf_9.setStyle(style_LokasiTanahWakaf_9_0);
+            }
+        }
+
         function setLayerVisibility(layer, show) {
             if (!layer) return;
             if (show && !map.hasLayer(layer)) {
@@ -2568,6 +3053,7 @@
                 map.removeLayer(layer);
             }
             syncLegendCheckboxes();
+            syncActiveUnionVarsFromMap();
         }
 
         (function buildSeparatedLegend() {
@@ -2616,14 +3102,42 @@
         })();
 
         /* =========================================================
-           PAPAN ANALISIS: DONUT CHART, SEBARAN KOTA & DIREKTORI ASET
+           PAPAN ANALISIS: DONUT CHART, SEBARAN KOTA, DIREKTORI & UNION LAYER
            ========================================================= */
+        function applyWakafFilter(filterKelas) {
+            activeWakafFilter = filterKelas;
+            document.querySelectorAll('#wakafFilterGroup .noir-chip').forEach(function(c) {
+                c.classList.toggle('active', c.getAttribute('data-kelas') === filterKelas);
+            });
+            setLayerVisibility(layer_LokasiTanahWakaf_9, true);
+            layer_LokasiTanahWakaf_9.setStyle(style_LokasiTanahWakaf_9_0);
+            renderWakafDirectory(filterKelas);
+        }
+
         function renderWakafDirectory(filterKelas) {
             var listEl = document.getElementById('wakafDirectoryList');
+            var captionEl = document.getElementById('direktoriCountCaption');
             if (!listEl) return;
+
             var filtered = wakafLayerLookup.filter(function(w) {
-                return filterKelas === 'ALL' || w.kelas.toLowerCase() === filterKelas.toLowerCase();
+                if (filterKelas === 'ALL') return true;
+                if (filterKelas === 'ANALISIS_LANJUTAN') return w.isSempurna;
+                return w.kelas.toLowerCase() === filterKelas.toLowerCase();
+            }).slice().sort(function(a, b) {
+                if (a.isSempurna === b.isSempurna) return 0;
+                return a.isSempurna ? -1 : 1;
             });
+
+            if (captionEl) {
+                if (filterKelas === 'ANALISIS_LANJUTAN') {
+                    captionEl.innerHTML = 'Menampilkan <strong style="color:#7dd3fc;">' + filtered.length + ' titik</strong> prioritas Analisis Lanjutan (Top Ranking)';
+                } else if (filterKelas === 'ALL') {
+                    captionEl.innerHTML = 'Menampilkan seluruh <strong style="color:var(--gold-bright);">' + filtered.length + ' titik</strong> aset tanah wakaf';
+                } else {
+                    captionEl.innerHTML = 'Menampilkan <strong style="color:var(--gold-bright);">' + filtered.length + ' titik</strong> kelas ' + filterKelas;
+                }
+            }
+
             if (!filtered.length) {
                 listEl.innerHTML = '<div style="font-size:11px;color:var(--text-muted);padding:8px;">Tidak ada aset wakaf pada kategori ini.</div>';
                 return;
@@ -2632,12 +3146,14 @@
             filtered.forEach(function(item) {
                 var card = document.createElement('div');
                 card.className = 'wakaf-dir-card';
+                var badgesHtml = badgeKesesuaian(item.kelas) + (item.isSempurna ? ' ' + badgeKesesuaian('Analisis Lanjutan') : '');
+                var luasTag = (item.luas && item.luas !== '-') ? (' &bull; Luas: <strong style="color:var(--gold-bright);">' + item.luas + ' m²</strong>') : '';
                 card.innerHTML =
                     '<div class="wakaf-dir-top">' +
                         '<span class="wakaf-dir-name">' + item.name + '</span>' +
-                        badgeKesesuaian(item.kelas) +
+                        '<div style="display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;">' + badgesHtml + '</div>' +
                     '</div>' +
-                    '<div class="wakaf-dir-meta">' + item.wilayah + ' &bull; Skor Total: <strong style="color:var(--gold-bright);">' + item.skorTotal + '</strong></div>';
+                    '<div class="wakaf-dir-meta">' + item.wilayah + luasTag + '</div>';
                 card.addEventListener('click', function() {
                     setLayerVisibility(layer_LokasiTanahWakaf_9, true);
                     map.flyTo(item.latlng, 16, { duration: 0.7 });
@@ -2647,9 +3163,248 @@
             });
         }
 
+        function buildUnionHtmlContent(mode) {
+            var passedItems = [];
+            var failedItems = [];
+
+            wakafLayerLookup.forEach(function(w) {
+                var res = evaluateWakafUnionStatus(w);
+                if (res.passed) {
+                    passedItems.push(w);
+                } else {
+                    failedItems.push({ item: w, failedVars: res.failedVars });
+                }
+            });
+
+            var activePillsHtml = activeUnionVarIds.map(function(vId) {
+                return '<span class="union-var-pill">' + UNION_VAR_META[vId].shortLabel + ' (Skor 2)</span>';
+            }).join('');
+
+            var currentTab = (mode === 'legend') ? unionLegendListTab : unionPapanListTab;
+            var listHtml = '';
+
+            if (currentTab === 'pass') {
+                if (!passedItems.length) {
+                    listHtml = '<div style="font-size:10px;color:var(--text-muted);padding:6px 2px;">Tidak ada titik wakaf yang memenuhi skor 2 di seluruh kombinasi layer ini.</div>';
+                } else {
+                    listHtml = passedItems.map(function(w, idx) {
+                        var starTag = w.isSempurna ? ' <span style="color:#7dd3fc;font-weight:700;" title="Skor Total = 2">★</span>' : '';
+                        return (
+                            '<div class="union-mini-item" data-wakaf-name="' + w.name.replace(/"/g, '&quot;') + '">' +
+                                '<span style="color:var(--text-light);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">' + (idx + 1) + '. ' + w.name + starTag + '</span>' +
+                                '<span style="color:#86efac;font-size:9px;font-weight:700;flex-shrink:0;">' + w.kelas + '</span>' +
+                            '</div>'
+                        );
+                    }).join('');
+                }
+            } else {
+                if (!failedItems.length) {
+                    listHtml = '<div style="font-size:10px;color:#86efac;padding:6px 2px;">Semua titik lolos pada kriteria layer aktif!</div>';
+                } else {
+                    listHtml = failedItems.map(function(entry, idx) {
+                        var w = entry.item;
+                        return (
+                            '<div class="union-mini-item" data-wakaf-name="' + w.name.replace(/"/g, '&quot;') + '">' +
+                                '<div style="min-width:0;flex:1;">' +
+                                    '<div style="color:var(--text-light);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">' + (idx + 1) + '. ' + w.name + '</div>' +
+                                    '<div style="color:#fca5a5;font-size:8.8px;">Gugur di: ' + entry.failedVars.join(', ') + ' (Skor 1)</div>' +
+                                '</div>' +
+                                '<span style="color:var(--text-muted);font-size:9px;flex-shrink:0;">' + w.kelas + '</span>' +
+                            '</div>'
+                        );
+                    }).join('');
+                }
+            }
+
+            var prefix = (mode === 'legend') ? 'legUnion' : 'papanUnion';
+            var listMaxHeight = (mode === 'legend') ? '115px' : '215px';
+
+            return (
+                '<div class="union-live-header">' +
+                    '<span><i class="fas fa-object-group"></i> Hasil Irisan Layer Aktif</span>' +
+                    '<button type="button" class="icon-btn-noir" id="' + prefix + 'ClearBtn" title="Nonaktifkan semua layer variabel" style="width:20px;height:20px;font-size:10px;">&times;</button>' +
+                '</div>' +
+                '<div class="union-active-chips">' + activePillsHtml + '</div>' +
+                '<div class="union-stat-grid">' +
+                    '<div class="union-stat-card">' +
+                        '<strong style="color:#86efac;">' + passedItems.length + ' Titik</strong>' +
+                        '<span>Memenuhi (Skor 2)</span>' +
+                    '</div>' +
+                    '<div class="union-stat-card">' +
+                        '<strong style="color:#fca5a5;">' + failedItems.length + ' Titik</strong>' +
+                        '<span>Tidak Masuk / Gugur</span>' +
+                    '</div>' +
+                '</div>' +
+                '<div class="union-sub-tabs">' +
+                    '<button type="button" class="union-sub-btn ' + (currentTab === 'pass' ? 'active-pass' : '') + '" id="' + prefix + 'TabPass">Lolos (' + passedItems.length + ')</button>' +
+                    '<button type="button" class="union-sub-btn ' + (currentTab === 'fail' ? 'active-fail' : '') + '" id="' + prefix + 'TabFail">Gugur (' + failedItems.length + ')</button>' +
+                '</div>' +
+                '<div class="union-mini-list" style="max-height:' + listMaxHeight + ';">' + listHtml + '</div>'
+            );
+        }
+
+        function bindUnionContainerEvents(container, mode) {
+            if (!container) return;
+            var prefix = (mode === 'legend') ? 'legUnion' : 'papanUnion';
+            var btnPass = document.getElementById(prefix + 'TabPass');
+            var btnFail = document.getElementById(prefix + 'TabFail');
+            var btnClear = document.getElementById(prefix + 'ClearBtn');
+
+            if (btnPass) {
+                btnPass.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    if (mode === 'legend') unionLegendListTab = 'pass';
+                    else unionPapanListTab = 'pass';
+                    updateUnionUI();
+                });
+            }
+            if (btnFail) {
+                btnFail.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    if (mode === 'legend') unionLegendListTab = 'fail';
+                    else unionPapanListTab = 'fail';
+                    updateUnionUI();
+                });
+            }
+            if (btnClear) {
+                btnClear.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    UNION_VAR_ORDER.forEach(function(vId) {
+                        var meta = UNION_VAR_META[vId];
+                        if (meta && meta.layer && map.hasLayer(meta.layer)) {
+                            map.removeLayer(meta.layer);
+                        }
+                    });
+                    syncLegendCheckboxes();
+                    syncActiveUnionVarsFromMap();
+                });
+            }
+
+            container.querySelectorAll('.union-mini-item').forEach(function(el) {
+                el.addEventListener('click', function() {
+                    var targetName = el.getAttribute('data-wakaf-name');
+                    var found = wakafLayerLookup.find(function(w) { return w.name === targetName; });
+                    if (found) {
+                        if (!map.hasLayer(layer_LokasiTanahWakaf_9)) {
+                            map.addLayer(layer_LokasiTanahWakaf_9);
+                            syncLegendCheckboxes();
+                        }
+                        map.flyTo(found.latlng, 16, { duration: 0.7 });
+                        found.layer.openPopup();
+                    }
+                });
+            });
+        }
+
+        function updateUnionUI() {
+            // 1. Sync chips in Papan Analisis -> Tab Union Layer
+            var chipGroup = document.getElementById('unionVarChipGroup');
+            if (chipGroup) {
+                chipGroup.innerHTML = UNION_VAR_ORDER.map(function(vId) {
+                    var meta = UNION_VAR_META[vId];
+                    var isOn = activeUnionVarIds.indexOf(vId) !== -1;
+                    return '<button type="button" class="union-var-chip ' + (isOn ? 'active' : '') + '" data-uvar="' + vId + '">' +
+                        '<i class="fas ' + (isOn ? 'fa-check-square' : 'fa-square') + '"></i> ' + meta.shortLabel +
+                    '</button>';
+                }).join('');
+
+                chipGroup.querySelectorAll('.union-var-chip').forEach(function(btn) {
+                    btn.addEventListener('click', function() {
+                        var vId = btn.getAttribute('data-uvar');
+                        var meta = UNION_VAR_META[vId];
+                        if (meta && meta.layer) {
+                            setLayerVisibility(meta.layer, !map.hasLayer(meta.layer));
+                        }
+                    });
+                });
+            }
+
+            // 2. Legend Union Live Box
+            var legBox = document.getElementById('legendUnionSummaryBox');
+            var papanResBox = document.getElementById('unionPapanResultContainer');
+
+            if (activeUnionVarIds.length === 0) {
+                if (legBox) {
+                    legBox.style.display = 'none';
+                    legBox.innerHTML = '';
+                }
+                if (papanResBox) {
+                    papanResBox.innerHTML =
+                        '<div class="control-box-dark" style="font-size:11px;color:var(--text-muted);line-height:1.5;">' +
+                            '<i class="fas fa-info-circle" style="color:var(--gold-bright);"></i> Belum ada layer variabel yang aktif. Klik salah satu atau beberapa layer di atas (misalnya <strong>RDTR</strong> lalu <strong>Banjir</strong>) untuk melihat titik wakaf yang lolos dan gugur secara otomatis.' +
+                        '</div>';
+                }
+                return;
+            }
+
+            if (legBox) {
+				var passedCnt = 0, failedCnt = 0;
+				wakafLayerLookup.forEach(function(w) {
+					if (evaluateWakafUnionStatus(w).passed) passedCnt++;
+					else failedCnt++;
+				});
+
+				legBox.style.display = 'block';
+				legBox.innerHTML =
+					'<div class="union-live-header">' +
+						'<span><i class="fas fa-object-group"></i> Ringkasan Union (' + activeUnionVarIds.length + ' Layer)</span>' +
+						'<button type="button" class="icon-btn-noir" id="legUnionClearBtn" title="Nonaktifkan semua layer variabel" style="width:20px;height:20px;font-size:10px;">&times;</button>' +
+					'</div>' +
+					'<div class="union-stat-grid" style="margin-bottom:7px;">' +
+						'<div class="union-stat-card">' +
+							'<strong style="color:#86efac;">' + passedCnt + ' Titik</strong>' +
+							'<span>Lulus</span>' +
+						'</div>' +
+						'<div class="union-stat-card">' +
+							'<strong style="color:#fca5a5;">' + failedCnt + ' Titik</strong>' +
+							'<span>Gugur</span>' +
+						'</div>' +
+					'</div>' +
+					'<button type="button" class="noir-btn gold-solid" id="btnOpenAnalisisFromLegend" style="width:100%;justify-content:center;padding:6px 8px;font-size:10.5px;">' +
+						'<i class="fas fa-chart-pie"></i> Buka Panel Analisis' +
+					'</button>';
+
+				var btnClearLeg = document.getElementById('legUnionClearBtn');
+				if (btnClearLeg) {
+					btnClearLeg.addEventListener('click', function(e) {
+						e.stopPropagation();
+						UNION_VAR_ORDER.forEach(function(vId) {
+							var meta = UNION_VAR_META[vId];
+							if (meta && meta.layer && map.hasLayer(meta.layer)) {
+								map.removeLayer(meta.layer);
+							}
+						});
+						syncLegendCheckboxes();
+						syncActiveUnionVarsFromMap();
+					});
+				}
+
+				var btnOpenPA = document.getElementById('btnOpenAnalisisFromLegend');
+				if (btnOpenPA) {
+					btnOpenPA.addEventListener('click', function(e) {
+						e.stopPropagation();
+						closeAllPanels('papan');
+						papanDrawer.classList.add('open');
+						btnTogglePapan.classList.add('active-rail');
+						document.querySelectorAll('.papan-tab').forEach(function(b) {
+							b.classList.toggle('active', b.getAttribute('data-ptab') === 'union');
+						});
+						document.querySelectorAll('.papan-pane').forEach(function(p) {
+							p.classList.toggle('active', p.id === 'ptab-union');
+						});
+						updateUnionUI();
+					});
+				}
+			}
+            if (papanResBox) {
+                papanResBox.innerHTML = '<div class="union-live-box" style="margin-top:0;">' + buildUnionHtmlContent('papan') + '</div>';
+                bindUnionContainerEvents(papanResBox, 'papan');
+            }
+        }
+
         (function initPapanAnalisis() {
             var total = wakafLayerLookup.length;
-            var cntSesuai = 0, cntKurang = 0, cntTidak = 0;
+            var cntSesuai = 0, cntKurang = 0, cntTidak = 0, cntSempurna = 0;
             var cityMap = {};
 
             wakafLayerLookup.forEach(function(w) {
@@ -2659,11 +3414,32 @@
                 else if (k.indexOf('tidak') !== -1) { cntTidak++; clsType = 'tidak'; }
                 else { cntKurang++; clsType = 'kurang'; }
 
+                if (w.isSempurna) cntSempurna++;
+
                 var cName = w.wilayah || 'DKI Jakarta';
                 if (!cityMap[cName]) cityMap[cName] = { total: 0, sesuai: 0, kurang: 0, tidak: 0 };
                 cityMap[cName].total++;
                 cityMap[cName][clsType]++;
             });
+
+            var badgeSkor2 = document.getElementById('countSkor2Badge');
+            if (badgeSkor2) {
+                badgeSkor2.textContent = cntSempurna + ' Titik (Top Ranking)';
+            }
+
+            var shortcutCard = document.getElementById('cardShortcutAnalisisLanjutan');
+            if (shortcutCard) {
+                shortcutCard.addEventListener('click', function() {
+                    // Switch to Daftar Aset tab and activate Analisis Lanjutan filter
+                    document.querySelectorAll('.papan-tab').forEach(function(b) {
+                        b.classList.toggle('active', b.getAttribute('data-ptab') === 'direktori');
+                    });
+                    document.querySelectorAll('.papan-pane').forEach(function(p) {
+                        p.classList.toggle('active', p.id === 'ptab-direktori');
+                    });
+                    applyWakafFilter('ANALISIS_LANJUTAN');
+                });
+            }
 
             document.getElementById('donutTotalNum').textContent = total;
             var pSesuai = total ? (cntSesuai / total * 100) : 0;
@@ -2675,9 +3451,9 @@
             ringEl.style.background = 'conic-gradient(#16a34a 0% ' + stop1 + '%, #d4af37 ' + stop1 + '% ' + stop2 + '%, #dc2626 ' + stop2 + '% 100%)';
 
             var legendItems = [
-                { label: 'Sesuai', count: cntSesuai, color: '#16a34a' },
-                { label: 'Kurang Sesuai', count: cntKurang, color: '#d4af37' },
-                { label: 'Tidak Sesuai', count: cntTidak, color: '#dc2626' }
+                { label: 'Sesuai', count: cntSesuai, color: '#16a34a', extra: ' (' + cntSempurna + ' Top Ranking)' },
+                { label: 'Kurang Sesuai', count: cntKurang, color: '#d4af37', extra: '' },
+                { label: 'Tidak Sesuai', count: cntTidak, color: '#dc2626', extra: '' }
             ];
             document.getElementById('donutLegendList').innerHTML = legendItems.map(function(li) {
                 var pct = total ? (li.count / total * 100).toFixed(1).replace('.', ',') : '0';
@@ -2712,6 +3488,7 @@
             }).join('');
 
             renderWakafDirectory('ALL');
+            updateUnionUI();
         })();
 
         /* Navigasi Sub-Tab Papan Analisis */
@@ -2731,12 +3508,7 @@
         /* Filter Titik Tanah Wakaf */
         document.querySelectorAll('#wakafFilterGroup .noir-chip').forEach(function(chip) {
             chip.addEventListener('click', function() {
-                document.querySelectorAll('#wakafFilterGroup .noir-chip').forEach(function(c) { c.classList.remove('active'); });
-                chip.classList.add('active');
-                activeWakafFilter = chip.getAttribute('data-kelas');
-                setLayerVisibility(layer_LokasiTanahWakaf_9, true);
-                layer_LokasiTanahWakaf_9.setStyle(style_LokasiTanahWakaf_9_0);
-                renderWakafDirectory(activeWakafFilter);
+                applyWakafFilter(chip.getAttribute('data-kelas'));
             });
         });
 
@@ -2916,11 +3688,13 @@
             updateMeasureReadout();
 
             activeWakafFilter = 'ALL';
+            activeUnionVarIds = [];
             document.querySelectorAll('#wakafFilterGroup .noir-chip').forEach(function(chip) {
                 chip.classList.toggle('active', chip.getAttribute('data-kelas') === 'ALL');
             });
             layer_LokasiTanahWakaf_9.setStyle(style_LokasiTanahWakaf_9_0);
             renderWakafDirectory('ALL');
+            updateUnionUI();
 
             kesesuaianOpacity = 0.85;
             opacitySlider.value = 85;
