@@ -1273,15 +1273,23 @@
         }
 
         @media (max-width: 820px), (max-width: 1024px) and (orientation: portrait) {
-            .top-command-bar {
-                top: 10px;
-                left: 10px;
-                right: 10px;
-                padding: 7px 9px;
-                gap: 6px;
-                border-radius: 14px;
-                align-items: center;
-            }
+			.papan-analisis-drawer {
+				top: 66px;
+				bottom: 144px;
+				left: 10px;
+				right: 10px;
+				width: auto;
+				max-width: none;
+				height: auto;
+				max-height: calc(100vh - 210px);
+				max-height: calc(100dvh - 210px);
+				overflow-y: auto;
+			}
+
+			.union-mini-list {
+				max-height: 115px;
+				overflow-y: auto;
+			}
 
             .mobile-top-left {
                 display: flex;
@@ -2129,7 +2137,7 @@
 
 		function isSkorSempurna(val, props) {
 			return !!(props && props['Is_Top_Rank'] === true);
-			}
+		}
 
         function isVarSkor2(val) {
             if (val === null || val === undefined) return false;
@@ -2733,22 +2741,16 @@
             json_LokasiTanahWakaf_9.features.forEach(function(feat, idx) {
                 var p = feat.properties || (feat.properties = {});
                 var rec = matchExcelRecord(feat, idx);
+                p['Luas_m2'] = (rec && rec.luas) ? rec.luas : (p['Luas_m2'] || null);
                 if (rec) {
-                    p['Alamat_Excel'] = rec.alamat;
-                    p['Luas_m2'] = rec.luas;
-                    p['Skor_Geol'] = rec.geo;
-                    p['Skor_Topo'] = rec.topo;
-                    p['Skor_RDTR'] = rec.rdtr;
-                    p['Skor_Banjr'] = rec.banjir;
-                    p['Skor_Gempa'] = rec.gempa;
-                    p['Is_Top_Rank'] = !!rec.isTopRank;
-                    if (rec.isTopRank) {
-                        p['Kesesuaian'] = 'Sesuai';
-                    }
-                } else {
-                    p['Alamat_Excel'] = null;
-                    p['Luas_m2'] = null;
-                    p['Is_Top_Rank'] = false;
+                    if (rec && p['Is_Top_Rank'] === undefined && rec.isTopRank !== undefined) {
+						p['Is_Top_Rank'] = (rec.isTopRank === true);
+					}
+                    if (p['Skor_Geol'] === undefined && rec.geo !== undefined) p['Skor_Geol'] = rec.geo;
+                    if (p['Skor_Topo'] === undefined && rec.topo !== undefined) p['Skor_Topo'] = rec.topo;
+                    if (p['Skor_RDTR'] === undefined && rec.rdtr !== undefined) p['Skor_RDTR'] = rec.rdtr;
+                    if (p['Skor_Banjr'] === undefined && rec.banjir !== undefined) p['Skor_Banjr'] = rec.banjir;
+                    if (p['Skor_Gempa'] === undefined && rec.gempa !== undefined) p['Skor_Gempa'] = rec.gempa;
                 }
             });
         }
@@ -2809,7 +2811,7 @@
             var polyZona = (wilayahInfo && wilayahInfo.insideDKI && wilayahInfo.zona && wilayahInfo.zona !== 'Tidak terklasifikasi')
                 ? wilayahInfo.zona
                 : null;
-            var kelas = sempurna ? 'Sesuai' : (polyZona || p['Kesesuaian'] || '-');
+            var kelas = sempurna ? 'Sesuai' : (p['Kesesuaian'] || polyZona || '-');
             p['Kesesuaian'] = kelas;
             var skorRdtrVal = getFeatureRdtrSkor(feature, latlng);
 
@@ -2823,7 +2825,6 @@
             var statusBadges = badgeKesesuaian(kelas) + (sempurna ? ' ' + badgeKesesuaian('Analisis Lanjutan') : '');
             var popupContent = buildCleanPopup(fmtVal(namaWakaf), [
                 ['Wilayah', fmtVal(wilayahInfo.wilayah)],
-                ['Alamat', fmtVal(p['Alamat_Excel'])],
                 ['Luas Lahan', fmtVal(p['Luas_m2'], ' m²')],
                 ['Kesesuaian Lahan', statusBadges],
                 ['RDTR (40%)', labelSkor2Kelas(skorRdtrVal)],
